@@ -1,3 +1,5 @@
+
+
 # OpenAI
 
 A Swift package for interacting with OpenAI
@@ -59,7 +61,7 @@ print(completions)
 A simple request for creating an image of a cat.
 ```swift
 let images = try await openai.images(for: "A white siamese cat")
-print(images) // images[0].url
+print(images) // images.data[0].url
 ```
 > This request supplies nil values by default for many of the available parameters, which can be supplied for added flexibility.
 
